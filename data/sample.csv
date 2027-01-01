@@ -1,0 +1,5 @@
+intent_id,attempt,amount_minor,channel,approved,decline_reason
+a,1,100,web,True,
+b,1,100,web,False,insufficient_funds
+b,2,100,web,True,
+c,1,100,web,False,invalid_details
